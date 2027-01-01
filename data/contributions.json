@@ -1,17 +1,17 @@
 {
   "username": "grmarttins",
-  "generated_at": "2026-12-31T14:28:53Z",
+  "generated_at": "2027-01-01T14:55:13Z",
   "range": {
     "start": "2025-12-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
-  "total_contributions": 303,
-  "active_days": 102,
+  "total_contributions": 304,
+  "active_days": 103,
   "avg_per_active_day": 3.0,
   "current_streak": {
-    "length": 23,
+    "length": 24,
     "start": "2026-12-08",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest_streak": {
     "length": 64,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-12",
-      "total": 101
+      "total": 102
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
   "days": [
@@ -1551,6 +1555,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ]
